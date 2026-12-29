@@ -1,1 +1,1 @@
-{ "scripts": { "test": "node --test || true" } }
+{ "scripts": { "test": "node --test" } }
