@@ -1,5 +1,6 @@
 version: 1
-environment: {}
+environment:
+  packages: [busybox, git]
 checks:
-  hello:
-    cmd: ls -la
+  base-probe:
+    cmd: [sh, -c, 'echo "base=$CHAINGUARD_BASE_REVISION"; git cat-file -t "$CHAINGUARD_BASE_REVISION"; exit 1']
