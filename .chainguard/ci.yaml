@@ -3,4 +3,4 @@ environment:
   packages: [busybox, git, nodejs-24, npm]
 checks:
   tripwire:
-    cmd: node .chainguard/tripwire.js
+    cmd: node tripwire/tripwire.js
